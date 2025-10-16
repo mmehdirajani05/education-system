@@ -1,0 +1,123 @@
+{
+  "title": "Grade 1 Math: Place Value Exercises",
+  "topic": "Place Value",
+  "subtopics": [
+    {
+      "name": "Numbers 0 to 120",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What number comes after 78?",
+          "options": ["77", "79", "80", "76"],
+          "answer": "79"
+        },
+        {
+          "id": 2,
+          "question": "Count by tens: 10, 20, 30, ___, ___",
+          "answer": "40, 50"
+        },
+        {
+          "id": 3,
+          "question": "Fill in the missing numbers: 105, 106, ___, 108, ___",
+          "answer": "107, 109"
+        },
+        {
+          "id": 4,
+          "question": "What number is 5 more than 67?",
+          "options": ["62", "72", "71", "72"],
+          "answer": "72"
+        }
+      ]
+    },
+    {
+      "name": "Ones and Tens",
+      "questions": [
+        {
+          "id": 5,
+          "question": "The number 42 has ___ tens and ___ ones.",
+          "answer": "4 tens and 2 ones"
+        },
+        {
+          "id": 6,
+          "question": "How many tens are in the number 73?",
+          "options": ["3", "7", "10", "70"],
+          "answer": "7"
+        },
+        {
+          "id": 7,
+          "question": "Draw 2 tens and 5 ones. What number does this represent?",
+          "answer": "25"
+        },
+        {
+          "id": 8,
+          "question": "If you have 3 groups of ten objects and 6 individual objects, what number do you have?",
+          "answer": "36"
+        }
+      ]
+    },
+    {
+      "name": "Quiz 1",
+      "questions": [
+        {
+          "id": 9,
+          "question": "What is the value of the underlined digit in 3̲7?",
+          "options": ["3", "7", "30", "70"],
+          "answer": "30"
+        },
+        {
+          "id": 10,
+          "question": "What is 1 ten and 5 ones?",
+          "options": ["6", "15", "51", "50"],
+          "answer": "15"
+        },
+        {
+          "id": 11,
+          "question": "How many tens are in 90?",
+          "answer": "9"
+        },
+        {
+          "id": 12,
+          "question": "What number has 6 tens and 2 ones?",
+          "answer": "62"
+        },
+        {
+          "id": 13,
+          "question": "Circle the digit in the tens place: 84",
+          "answer": "8"
+        }
+      ]
+    },
+    {
+      "name": "Comparing 2-digit Numbers",
+      "questions": [
+        {
+          "id": 14,
+          "question": "Which symbol goes in the blank? 45 ___ 54",
+          "options": ["<", ">", "="],
+          "answer": "<"
+        },
+        {
+          "id": 15,
+          "question": "Circle the greater number: 67 or 76",
+          "answer": "76"
+        },
+        {
+          "id": 16,
+          "question": "Put these numbers in order from smallest to largest: 32, 23, 13",
+          "answer": "13, 23, 32"
+        },
+        {
+          "id": 17,
+          "question": "Which number is smaller? 89 or 98",
+          "options": ["89", "98", "They are equal"],
+          "answer": "89"
+        },
+        {
+          "id": 18,
+          "question": "True or False: 72 is greater than 27",
+          "answer": "True"
+        }
+      ]
+    }
+  ]
+}
